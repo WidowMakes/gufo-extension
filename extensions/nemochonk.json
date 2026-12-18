@@ -19,8 +19,8 @@
   "releases": [
     {
       "version": "0.2.0",
-      "revision": "8357adb6692b49f18ca11f7174c1d34defaf8af9",
-      "digest": "sha256:29eff5a07d0c472ca8d7395fd9d5e8a00cc5104f4af554da0b425155d875ae73",
+      "revision": "e56f7ad626eb85092e98d9c51a67153e2ddac110",
+      "digest": "sha256:0a3ed191049bf253c7aab1b869174584370e74bd37768e1d124f89d17d5e101d",
       "api_version": ">= 0.3.74",
       "platforms": [
         "linux"
