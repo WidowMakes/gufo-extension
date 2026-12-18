@@ -1061,19 +1061,18 @@
         "@widowmakes"
       ],
       "quantization": [
-        "MXFP4",
-        "BF16"
+        "MXFP4"
       ],
       "releases": [
         {
           "api_version": ">= 0.3.74",
-          "digest": "sha256:79a1466ba2ec23222a854184d05fa2984dfaa8e9304dd65ef82f0e6846d405aa",
-          "notes": "0.1.1: MXFP4-MTP text generation, reasoning split, Mistral v15 tools, BF16 mmproj vision, prefix cache reuse, and Strix Halo performance benchmarks.",
+          "digest": "sha256:84bbd7e1a4d1405aad6592608cf67df9774d787d1bbc2cdf10578e8f3c69f03c",
+          "notes": "0.2.0: MXFP4-MTP text generation, reasoning split, Mistral v15 tools, BF16 mmproj vision, prefix cache reuse, multi-session isolation, and trimmed c6d7b7c1 vendoring with full third-party notices.",
           "platforms": [
             "linux"
           ],
-          "revision": "68a5ef03202a868559f178664087d4e098bc529b",
-          "version": "0.1.1"
+          "revision": "4cd5d4a20ad6289b175e53aaf75f9b76747187de",
+          "version": "0.2.0"
         }
       ],
       "source": "https://github.com/WidowMakes/nemochonk-gufo-extension"

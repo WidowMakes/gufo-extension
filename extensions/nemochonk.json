@@ -10,8 +10,7 @@
   "source": "https://github.com/WidowMakes/nemochonk-gufo-extension",
   "base_model": "NemoChonk Nano 95B-A7B",
   "quantization": [
-    "MXFP4",
-    "BF16"
+    "MXFP4"
   ],
   "drafting": [
     "mtp"
@@ -19,14 +18,14 @@
   "image_input": true,
   "releases": [
     {
-      "version": "0.1.1",
-      "revision": "68a5ef03202a868559f178664087d4e098bc529b",
-      "digest": "sha256:79a1466ba2ec23222a854184d05fa2984dfaa8e9304dd65ef82f0e6846d405aa",
+      "version": "0.2.0",
+      "revision": "4cd5d4a20ad6289b175e53aaf75f9b76747187de",
+      "digest": "sha256:84bbd7e1a4d1405aad6592608cf67df9774d787d1bbc2cdf10578e8f3c69f03c",
       "api_version": ">= 0.3.74",
       "platforms": [
         "linux"
       ],
-      "notes": "0.1.1: MXFP4-MTP text generation, reasoning split, Mistral v15 tools, BF16 mmproj vision, prefix cache reuse, and Strix Halo performance benchmarks."
+      "notes": "0.2.0: MXFP4-MTP text generation, reasoning split, Mistral v15 tools, BF16 mmproj vision, prefix cache reuse, multi-session isolation, and trimmed c6d7b7c1 vendoring with full third-party notices."
     }
   ]
 }
