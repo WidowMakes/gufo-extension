@@ -1048,6 +1048,36 @@
       ],
       "source": "https://github.com/mecattaf/muse-glimmer-gufo-extension"
     },
+    "nemochonk": {
+      "base_model": "NemoChonk Nano 95B-A7B",
+      "description": "NemoChonk Nano 95B-A7B Preview (MXFP4-MTP) with Pixtral vision and MTP drafting on Linux gfx1151",
+      "drafting": [
+        "mtp"
+      ],
+      "homepage": "https://github.com/WidowMakes/nemochonk-gufo-extension",
+      "image_input": true,
+      "license": "MIT",
+      "maintainers": [
+        "@widowmakes"
+      ],
+      "quantization": [
+        "MXFP4",
+        "BF16"
+      ],
+      "releases": [
+        {
+          "api_version": ">= 0.3.74",
+          "digest": "sha256:79a1466ba2ec23222a854184d05fa2984dfaa8e9304dd65ef82f0e6846d405aa",
+          "notes": "0.1.1: MXFP4-MTP text generation, reasoning split, Mistral v15 tools, BF16 mmproj vision, prefix cache reuse, and Strix Halo performance benchmarks.",
+          "platforms": [
+            "linux"
+          ],
+          "revision": "68a5ef03202a868559f178664087d4e098bc529b",
+          "version": "0.1.1"
+        }
+      ],
+      "source": "https://github.com/WidowMakes/nemochonk-gufo-extension"
+    },
     "nemotron": {
       "base_model": "Nemotron 3.5 Bolt 74B-A9B",
       "description": "NVIDIA Nemotron 3.5 Bolt 74B-A9B on Strix Halo: LiLiCorr drafting, image input and Gufo's continuation cache",
