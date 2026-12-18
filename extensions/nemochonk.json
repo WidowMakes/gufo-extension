@@ -19,13 +19,13 @@
   "releases": [
     {
       "version": "0.2.0",
-      "revision": "4cd5d4a20ad6289b175e53aaf75f9b76747187de",
-      "digest": "sha256:84bbd7e1a4d1405aad6592608cf67df9774d787d1bbc2cdf10578e8f3c69f03c",
+      "revision": "8357adb6692b49f18ca11f7174c1d34defaf8af9",
+      "digest": "sha256:29eff5a07d0c472ca8d7395fd9d5e8a00cc5104f4af554da0b425155d875ae73",
       "api_version": ">= 0.3.74",
       "platforms": [
         "linux"
       ],
-      "notes": "0.2.0: MXFP4-MTP text generation, reasoning split, Mistral v15 tools, BF16 mmproj vision, prefix cache reuse, multi-session isolation, and trimmed c6d7b7c1 vendoring with full third-party notices."
+      "notes": "0.2.0: MXFP4-MTP text generation, reasoning split, Mistral v15 tools, lazy BF16 mmproj vision, 32k default context, prefix cache reuse, multi-session isolation, and trimmed c6d7b7c1 vendoring with full third-party notices."
     }
   ]
 }
